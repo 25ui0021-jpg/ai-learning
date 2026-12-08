@@ -2,7 +2,9 @@
 
 ## 成果物
 
-ここに今回の成果物を書くか、同じフォルダに置いたファイルへリンクしてください。
+
+<img width="1200" height="800" alt="0cec92d6956804872d3c724da992f2edadbbbccdf337021ba4c4f7ac22ef14d6" src="https://github.com/user-attachments/assets/ef584572-0e43-46ba-b1c9-a535003afcc0" />
+
 
 ## 使用したAI
 
